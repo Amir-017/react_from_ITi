@@ -8,6 +8,7 @@ import App from "./App";
 import MainLayout from "./layouts/MainLayout";
 import errorPage from "./pages/ErrorPage";
 import ErrorPage from "./pages/ErrorPage";
+import { ProductGraphql } from "./pages/ProductGraphql";
 
 let router = createBrowserRouter([
   {
@@ -25,6 +26,10 @@ let router = createBrowserRouter([
       {
         path: "/users",
         lazy: () => import("./pages/Users"),
+      },
+       {
+        path: "/productGraphql",
+        Component: ProductGraphql,
       },
     ],
   },
